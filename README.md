@@ -2,6 +2,10 @@
 
 A robust Flutter and Android native application designed to master and monitor application lifecycle states, configuration changes, foreground service uptime, exact alarms scheduling, WorkManager background tasks, and full data persistence across process death.
 
+## Demo Video
+
+Watch the demo video: [https://youtu.be/Q6KqNfJtNas](https://youtu.be/Q6KqNfJtNas)
+
 ## Features
 
 1. **Dashboard UI**: A premium glassmorphic dashboard showcasing live app states, last pause times, cumulative configuration changes, and foreground service uptime.
